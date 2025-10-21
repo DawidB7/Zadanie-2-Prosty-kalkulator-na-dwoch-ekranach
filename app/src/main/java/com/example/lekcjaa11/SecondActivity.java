@@ -26,6 +26,6 @@ public class SecondActivity extends AppCompatActivity {
         int b = intent.getIntExtra(MainActivity.EXTRA_NUMBER2, 0);
         int wynik = a + b;
 
-        textView.setText(wynik);
+        textView.setText("Wynik: " + wynik);
     }
 }
